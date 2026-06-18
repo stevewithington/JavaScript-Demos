@@ -6,6 +6,6 @@
 		"less": "lessc ./legacy.less ./legacy.css"
 	},
 	"devDependencies": {
-		"less": "3.11.1"
+		"less": "3.13.1"
 	}
 }
