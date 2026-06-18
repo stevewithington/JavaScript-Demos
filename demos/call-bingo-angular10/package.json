@@ -12,7 +12,7 @@
 		"@angular/animations": "10.1.2",
 		"@angular/common": "10.1.2",
 		"@angular/compiler": "10.1.2",
-		"@angular/core": "10.1.2",
+		"@angular/core": "20.3.25",
 		"@angular/forms": "10.1.2",
 		"@angular/platform-browser": "10.1.2",
 		"@angular/platform-browser-dynamic": "10.1.2",
@@ -24,7 +24,7 @@
 	},
 	"devDependencies": {
 		"@angular-devkit/build-angular": "0.1000.6",
-		"@angular/cli": "10.0.6",
+		"@angular/cli": "22.0.3",
 		"@angular/compiler-cli": "10.1.2",
 		"typescript": "3.9.5"
 	}
