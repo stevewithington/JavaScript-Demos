@@ -7,9 +7,9 @@
 		"watch": "webpack --watch"
 	},
 	"dependencies": {
-		"@angular/common": "4.4.0-RC.0",
+		"@angular/common": "20.3.25",
 		"@angular/compiler": "4.4.0-RC.0",
-		"@angular/core": "4.4.0-RC.0",
+		"@angular/core": "20.3.25",
 		"@angular/forms": "4.4.0-RC.0",
 		"@angular/http": "4.4.0-RC.0",
 		"@angular/platform-browser": "4.4.0-RC.0",
